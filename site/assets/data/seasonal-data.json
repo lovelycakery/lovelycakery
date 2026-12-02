@@ -74,6 +74,23 @@
       "subImages": [
         "assets/images/seasonal/耶誕千層 (3)-2.jpg"
       ]
+    },
+    {
+      "image": "assets/images/seasonal/耶誕千層 (2).jpg",
+      "name": "莓果乳酪耶誕玫瑰千層",
+      "name_en": "Berry Cheese Christmas Rose Mille Crepes",
+      "description": "手工綜合莓果醬(藍莓 草莓 櫻桃)\n澳洲奶油乳酪\n大湖新鮮草莓\n珍珠彩糖",
+      "description_en": "Handcrafted mixed berry compote with blueberries, strawberries, and cherries, Australian cream cheese, fresh strawberries from Dahu Lake, and pearl sugar pearls",
+      "tags": [
+        "無咖啡因",
+        "奶蛋素",
+        "無酒精"
+      ],
+      "prices": {
+        "size6": "1780",
+        "size8": "3180",
+        "slice": "300"
+      }
     }
   ]
 }
