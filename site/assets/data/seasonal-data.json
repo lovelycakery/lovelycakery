@@ -54,6 +54,26 @@
       "subImages": [
         "assets/images/seasonal/香草抹茶耶誕樹千層-2.jpg"
       ]
+    },
+    {
+      "image": "assets/images/seasonal/耶誕千層 (3).jpg",
+      "name": "藍莓OREO小花圈千層",
+      "name_en": "Blueberry Oreo Mille-feuille",
+      "description": "OREO千層\n大湖新鮮草莓\n新鮮藍莓\nminioreo\n珍珠彩糖",
+      "description_en": "Delicate layers featuring Daqhu fresh strawberries, blueberries, mini Oreos, and pearl sugar for a delightful crunch and vibrant flavor.",
+      "tags": [
+        "奶蛋素",
+        "無酒精",
+        "無咖啡因"
+      ],
+      "prices": {
+        "size6": "1780",
+        "size8": "3180",
+        "slice": "300"
+      },
+      "subImages": [
+        "assets/images/seasonal/耶誕千層 (3)-2.jpg"
+      ]
     }
   ]
 }
