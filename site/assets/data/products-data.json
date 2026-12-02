@@ -694,7 +694,7 @@
       "id": "seasonal",
       "name": "新品上市",
       "name_en": "Seasonal Specials",
-      "show": false,
+      "show": true,
       "emptyText": "🍰 新品籌備中，敬請期待～ ✨",
       "emptyText_en": "Coming Soon — Stay Tuned!",
       "style": ""
