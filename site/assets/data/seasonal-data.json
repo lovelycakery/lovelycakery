@@ -31,7 +31,10 @@
         "size6": "1780",
         "size8": "3180",
         "slice": "300"
-      }
+      },
+      "subImages": [
+        "assets/images/seasonal/榛果巧克力薑餅人千層-2.jpg"
+      ]
     },
     {
       "image": "assets/images/seasonal/耶誕千層 (1).jpg",
