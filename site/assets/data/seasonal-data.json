@@ -32,6 +32,25 @@
         "size8": "3180",
         "slice": "300"
       }
+    },
+    {
+      "image": "assets/images/seasonal/耶誕千層 (1).jpg",
+      "name": "香草抹茶耶誕樹千層",
+      "name_en": "Matcha Vanilla Christmas Tree Mille Crepes",
+      "description": "靜岡小柳津抹茶\n提拉米蘇威化餅\n珍珠彩糖\n大湖新鮮草莓\n香烤堅果碎",
+      "description_en": "Delicate layers of Shizuoka matcha and tiramisu with crispy wafer, topped with pearl candy, fresh Dahu strawberries, and roasted nut crumble.",
+      "tags": [
+        "無酒精",
+        "奶蛋素"
+      ],
+      "prices": {
+        "size6": "1780",
+        "size8": "3180",
+        "slice": "300"
+      },
+      "subImages": [
+        "assets/images/seasonal/香草抹茶耶誕樹千層-2.jpg"
+      ]
     }
   ]
 }
