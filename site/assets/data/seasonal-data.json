@@ -1,4 +1,21 @@
 {
   "schema_version": 1,
-  "items": []
+  "items": [
+    {
+      "image": "assets/images/seasonal/未命名設計 - 2026-12-01T170020.287.jpg",
+      "name": "抹茶草莓千層",
+      "name_en": "Matcha Strawberry Mille Crepes",
+      "description": "靜岡小柳津抹茶\n大湖新鮮草莓\n柑橘瓣 新鮮藍莓\n香烤綜合堅果碎",
+      "description_en": "Shizuoka Kouyamadera matcha paired with fresh Lake Dahu strawberries, citrus segments, and blueberries, topped with toasted mixed nut crumble.",
+      "tags": [
+        "奶蛋素",
+        "無酒精"
+      ],
+      "prices": {
+        "size6": "1880",
+        "size8": "3380",
+        "slice": "320"
+      }
+    }
+  ]
 }
